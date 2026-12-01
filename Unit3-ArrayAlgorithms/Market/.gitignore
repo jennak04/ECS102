@@ -1,17 +1,4 @@
 .vscode/
 *.class
 
-{
-    "version": "0.2.0",
-    "configurations": [
-        {
-            "type": "java",
-            "name": "PriceFeed",
-            "request": "launch",
-            "mainClass": "PriceFeed",
-            "env": {
-                "API_KEY": "dbu6u69r01qv51jak8p0dbu6u69r01qv51jak8pg"
-            }
-        }
-    ]
-}
+API_KEY: "dbu6u69r01qv51jak8p0dbu6u69r01qv51jak8pg"
