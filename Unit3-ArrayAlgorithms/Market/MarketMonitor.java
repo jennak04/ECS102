@@ -23,6 +23,15 @@ public class MarketMonitor {
         }
         currentPrice = price;
         totalTicks++;
+        priceSum += price;
+
+        if (price > highestPrice){
+            highestPrice = price;
+        }
+
+        if (price <lowestPrice){
+            lowestPrice = price;
+        }
     }
 
     public double getAveragePrice(){
