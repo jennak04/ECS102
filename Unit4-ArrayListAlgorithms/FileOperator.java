@@ -7,10 +7,10 @@ public class FileOperator{
   public static ArrayList<String> getStringData(String fileName){
     ArrayList<String> list = new ArrayList<>();
     try{
-    myFile = new File(fileName);
-    fileReader = new Scanner(myFile);
-    while(fileReader.hasNextLine()){
-        list.add(fileReader.nextLine());
+      myFile = new File(fileName);
+      fileReader = new Scanner(myFile);
+      while(fileReader.hasNextLine()){
+          list.add(fileReader.nextLine());
     }
     fileReader.close();
     } catch(Exception e){
